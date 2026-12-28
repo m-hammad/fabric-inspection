@@ -1,0 +1,1403 @@
+{
+  "made_on": "2026-12-26",
+  "photos": 202,
+  "versions": {
+    "simple method": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.625,
+      "found_at_half": 0.2629,
+      "marks_right": 0.4128,
+      "balance": 0.4972,
+      "false_alarms_per_photo": 1.0,
+      "fit": 0.1598,
+      "named_right": null,
+      "found_and_named_right": null,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.5551,
+        0.6957
+      ],
+      "found_at_half_margin": [
+        0.2026,
+        0.3235
+      ],
+      "marks_right_margin": [
+        0.3489,
+        0.4769
+      ],
+      "balance_margin": [
+        0.434,
+        0.5615
+      ],
+      "marking": {
+        "mark_from": 0.4,
+        "min_area": 0.0032
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 0.88,
+          "named_right": 0.0
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.6087,
+          "named_right": 0.0
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.087,
+          "named_right": 0.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 0.5,
+          "named_right": 0.0
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.6333,
+          "named_right": 0.0
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.75,
+          "named_right": 0.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 0.7368,
+          "named_right": 0.0
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.6667,
+          "named_right": 0.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.6829,
+          "named_right": 0.0
+        }
+      }
+    },
+    "moved-0": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.875,
+      "found_at_half": 0.6422,
+      "marks_right": 0.8458,
+      "balance": 0.8602,
+      "false_alarms_per_photo": 0.1832,
+      "fit": 0.573,
+      "named_right": 0.9409,
+      "found_and_named_right": 0.8233,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.8099,
+        0.927
+      ],
+      "found_at_half_margin": [
+        0.5786,
+        0.6973
+      ],
+      "marks_right_margin": [
+        0.7938,
+        0.904
+      ],
+      "balance_margin": [
+        0.8154,
+        0.897
+      ],
+      "named_right_margin": [
+        0.9081,
+        0.9703
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0008
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 0.96
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.8261,
+          "named_right": 0.8947
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 1.0,
+          "named_right": 0.9
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.5333,
+          "named_right": 1.0
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 1.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 0.7368
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.9259,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.8537,
+          "named_right": 0.9429
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.2437,
+        "average_certainty": 0.2833
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.8,
+        "named_like_the_cloth": 0.0833
+      }
+    },
+    "moved-1": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8966,
+      "found_at_half": 0.5474,
+      "marks_right": 0.8776,
+      "balance": 0.887,
+      "false_alarms_per_photo": 0.1436,
+      "fit": 0.4974,
+      "named_right": 0.9471,
+      "found_and_named_right": 0.8491,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.8502,
+        0.9322
+      ],
+      "found_at_half_margin": [
+        0.4792,
+        0.6102
+      ],
+      "marks_right_margin": [
+        0.8181,
+        0.9308
+      ],
+      "balance_margin": [
+        0.847,
+        0.9183
+      ],
+      "named_right_margin": [
+        0.9179,
+        0.9753
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0004
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 0.96
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.7826,
+          "named_right": 0.8333
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.6667,
+          "named_right": 0.95
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 1.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 0.7895
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.8519,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.9512,
+          "named_right": 0.9487
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.2183,
+        "average_certainty": 0.2995
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.8333,
+        "named_like_the_cloth": 0.06
+      }
+    },
+    "moved-2": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.9009,
+      "found_at_half": 0.7155,
+      "marks_right": 0.865,
+      "balance": 0.8826,
+      "false_alarms_per_photo": 0.1584,
+      "fit": 0.6071,
+      "named_right": 0.9474,
+      "found_and_named_right": 0.8534,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.852,
+        0.944
+      ],
+      "found_at_half_margin": [
+        0.6417,
+        0.7726
+      ],
+      "marks_right_margin": [
+        0.8266,
+        0.9111
+      ],
+      "balance_margin": [
+        0.8513,
+        0.9134
+      ],
+      "named_right_margin": [
+        0.9204,
+        0.972
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0016
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 0.96
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.7826,
+          "named_right": 0.8333
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 1.0,
+          "named_right": 0.9
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.7,
+          "named_right": 0.9524
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 1.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 0.8421
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.963,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.878,
+          "named_right": 0.9722
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.2843,
+        "average_certainty": 0.2624
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.8033,
+        "named_like_the_cloth": 0.0733
+      }
+    },
+    "plain-0": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8664,
+      "found_at_half": 0.6853,
+      "marks_right": 0.939,
+      "balance": 0.9012,
+      "false_alarms_per_photo": 0.0644,
+      "fit": 0.5997,
+      "named_right": 0.9701,
+      "found_and_named_right": 0.8405,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7938,
+        0.9263
+      ],
+      "found_at_half_margin": [
+        0.613,
+        0.7555
+      ],
+      "marks_right_margin": [
+        0.9056,
+        0.9716
+      ],
+      "balance_margin": [
+        0.8613,
+        0.9313
+      ],
+      "named_right_margin": [
+        0.9458,
+        0.9904
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0016
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.7826,
+          "named_right": 0.8889
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 0.9,
+          "named_right": 1.0
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.5333,
+          "named_right": 0.9375
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 0.9545
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 0.9474
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.8293,
+          "named_right": 0.9706
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.335,
+        "average_certainty": 0.3847
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.67,
+        "named_like_the_cloth": 0.15
+      }
+    },
+    "plain-1": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8448,
+      "found_at_half": 0.6638,
+      "marks_right": 0.8864,
+      "balance": 0.8651,
+      "false_alarms_per_photo": 0.1238,
+      "fit": 0.601,
+      "named_right": 0.9643,
+      "found_and_named_right": 0.8147,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7799,
+        0.9
+      ],
+      "found_at_half_margin": [
+        0.5932,
+        0.7297
+      ],
+      "marks_right_margin": [
+        0.8363,
+        0.9349
+      ],
+      "balance_margin": [
+        0.823,
+        0.9003
+      ],
+      "named_right_margin": [
+        0.9365,
+        0.9853
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0016
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.7826,
+          "named_right": 0.8889
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 0.95,
+          "named_right": 0.9474
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.4667,
+          "named_right": 1.0
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 1.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 0.8947
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.9259,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.7805,
+          "named_right": 0.9375
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.3198,
+        "average_certainty": 0.3476
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.6833,
+        "named_like_the_cloth": 0.1167
+      }
+    },
+    "plain-2": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8707,
+      "found_at_half": 0.569,
+      "marks_right": 0.8707,
+      "balance": 0.8707,
+      "false_alarms_per_photo": 0.1485,
+      "fit": 0.5518,
+      "named_right": 0.9752,
+      "found_and_named_right": 0.8491,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.8103,
+        0.9193
+      ],
+      "found_at_half_margin": [
+        0.502,
+        0.63
+      ],
+      "marks_right_margin": [
+        0.8097,
+        0.9204
+      ],
+      "balance_margin": [
+        0.8277,
+        0.9067
+      ],
+      "named_right_margin": [
+        0.9528,
+        0.995
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0008
+      },
+      "by_kind": {
+        "DropStitch": {
+          "faults": 25,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Hole": {
+          "faults": 23,
+          "found": 0.7826,
+          "named_right": 0.8889
+        },
+        "Horizontal LineMark": {
+          "faults": 23,
+          "found": 0.9565,
+          "named_right": 1.0
+        },
+        "Knot": {
+          "faults": 20,
+          "found": 0.95,
+          "named_right": 0.8947
+        },
+        "Oil Spot": {
+          "faults": 30,
+          "found": 0.6,
+          "named_right": 1.0
+        },
+        "Setup": {
+          "faults": 24,
+          "found": 0.9167,
+          "named_right": 1.0
+        },
+        "Slub": {
+          "faults": 19,
+          "found": 1.0,
+          "named_right": 1.0
+        },
+        "Vertical LineMark": {
+          "faults": 27,
+          "found": 0.8889,
+          "named_right": 1.0
+        },
+        "Yarn Dust": {
+          "faults": 41,
+          "found": 0.8537,
+          "named_right": 0.9714
+        }
+      },
+      "plain_cloth": {
+        "photos": 197,
+        "named_like_the_hidden_fault": 0.3198,
+        "average_certainty": 0.3674
+      },
+      "after_moving": {
+        "moved_faults": 300,
+        "named_like_the_fault": 0.6833,
+        "named_like_the_cloth": 0.1367
+      }
+    }
+  },
+  "chosen": {
+    "version": "moved-1",
+    "marking": {
+      "mark_from": 0.9,
+      "min_area": 0.0004
+    },
+    "name_from": 0.7,
+    "name_limits_tried": [
+      {
+        "name_from": 0.2,
+        "names_shown": 1.0,
+        "shown_names_right": 0.9471
+      },
+      {
+        "name_from": 0.25,
+        "names_shown": 1.0,
+        "shown_names_right": 0.9471
+      },
+      {
+        "name_from": 0.3,
+        "names_shown": 1.0,
+        "shown_names_right": 0.9471
+      },
+      {
+        "name_from": 0.35,
+        "names_shown": 0.9952,
+        "shown_names_right": 0.9517
+      },
+      {
+        "name_from": 0.4,
+        "names_shown": 0.9904,
+        "shown_names_right": 0.9515
+      },
+      {
+        "name_from": 0.45,
+        "names_shown": 0.9904,
+        "shown_names_right": 0.9515
+      },
+      {
+        "name_from": 0.5,
+        "names_shown": 0.9808,
+        "shown_names_right": 0.951
+      },
+      {
+        "name_from": 0.55,
+        "names_shown": 0.9567,
+        "shown_names_right": 0.9648
+      },
+      {
+        "name_from": 0.6,
+        "names_shown": 0.9423,
+        "shown_names_right": 0.9745
+      },
+      {
+        "name_from": 0.65,
+        "names_shown": 0.9231,
+        "shown_names_right": 0.9792
+      },
+      {
+        "name_from": 0.7,
+        "names_shown": 0.9038,
+        "shown_names_right": 0.984
+      },
+      {
+        "name_from": 0.75,
+        "names_shown": 0.8942,
+        "shown_names_right": 0.9839
+      },
+      {
+        "name_from": 0.8,
+        "names_shown": 0.8462,
+        "shown_names_right": 0.9943
+      },
+      {
+        "name_from": 0.85,
+        "names_shown": 0.8029,
+        "shown_names_right": 1.0
+      },
+      {
+        "name_from": 0.9,
+        "names_shown": 0.7115,
+        "shown_names_right": 1.0
+      },
+      {
+        "name_from": 0.95,
+        "names_shown": 0.5481,
+        "shown_names_right": 1.0
+      }
+    ],
+    "by_kind": {
+      "DropStitch": {
+        "faults": 25,
+        "found": 1.0,
+        "named_right": 0.96
+      },
+      "Hole": {
+        "faults": 23,
+        "found": 0.7826,
+        "named_right": 0.8333
+      },
+      "Horizontal LineMark": {
+        "faults": 23,
+        "found": 0.9565,
+        "named_right": 1.0
+      },
+      "Knot": {
+        "faults": 20,
+        "found": 1.0,
+        "named_right": 1.0
+      },
+      "Oil Spot": {
+        "faults": 30,
+        "found": 0.6667,
+        "named_right": 0.95
+      },
+      "Setup": {
+        "faults": 24,
+        "found": 0.9167,
+        "named_right": 1.0
+      },
+      "Slub": {
+        "faults": 19,
+        "found": 1.0,
+        "named_right": 0.7895
+      },
+      "Vertical LineMark": {
+        "faults": 27,
+        "found": 0.8519,
+        "named_right": 1.0
+      },
+      "Yarn Dust": {
+        "faults": 41,
+        "found": 0.9512,
+        "named_right": 0.9487
+      }
+    }
+  },
+  "a_factory_it_never_saw": {
+    "F1": {
+      "photos": 23,
+      "simple method": {
+        "photos": 23,
+        "faults": 23,
+        "found": 0.5652,
+        "found_at_half": 0.3478,
+        "marks_right": 0.3714,
+        "balance": 0.4483,
+        "false_alarms_per_photo": 0.9565,
+        "fit": 0.1075,
+        "named_right": null,
+        "found_and_named_right": null,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.3467,
+          0.7402
+        ],
+        "found_at_half_margin": [
+          0.1304,
+          0.5652
+        ],
+        "marks_right_margin": [
+          0.2055,
+          0.5556
+        ],
+        "balance_margin": [
+          0.2454,
+          0.6251
+        ],
+        "marking": {
+          "mark_from": 0.4,
+          "min_area": 0.0032
+        },
+        "by_kind": {
+          "Knot": {
+            "faults": 20,
+            "found": 0.5,
+            "named_right": 0.0
+          },
+          "Yarn Dust": {
+            "faults": 3,
+            "found": 1.0,
+            "named_right": 0.0
+          }
+        }
+      },
+      "never saw this factory": {
+        "photos": 23,
+        "faults": 23,
+        "found": 0.8261,
+        "found_at_half": 0.2609,
+        "marks_right": 0.8636,
+        "balance": 0.8444,
+        "false_alarms_per_photo": 0.1304,
+        "fit": 0.2817,
+        "named_right": 0.0,
+        "found_and_named_right": 0.0,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.6522,
+          0.9565
+        ],
+        "found_at_half_margin": [
+          0.087,
+          0.4348
+        ],
+        "marks_right_margin": [
+          0.692,
+          1.0
+        ],
+        "balance_margin": [
+          0.7199,
+          0.9362
+        ],
+        "named_right_margin": [
+          0.0,
+          0.0
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0004
+        },
+        "by_kind": {
+          "Knot": {
+            "faults": 20,
+            "found": 0.8,
+            "named_right": 0.0
+          },
+          "Yarn Dust": {
+            "faults": 3,
+            "found": 1.0,
+            "named_right": 0.0
+          }
+        }
+      },
+      "saw it (the chosen version)": {
+        "photos": 23,
+        "faults": 23,
+        "found": 1.0,
+        "found_at_half": 0.6957,
+        "marks_right": 0.9583,
+        "balance": 0.9787,
+        "false_alarms_per_photo": 0.0435,
+        "fit": 0.5095,
+        "named_right": 0.9565,
+        "found_and_named_right": 0.9565,
+        "quiet_when_clean": null,
+        "found_margin": [
+          1.0,
+          1.0
+        ],
+        "found_at_half_margin": [
+          0.5217,
+          0.8696
+        ],
+        "marks_right_margin": [
+          0.8846,
+          1.0
+        ],
+        "balance_margin": [
+          0.9388,
+          1.0
+        ],
+        "named_right_margin": [
+          0.8696,
+          1.0
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0004
+        },
+        "by_kind": {
+          "Knot": {
+            "faults": 20,
+            "found": 1.0,
+            "named_right": 1.0
+          },
+          "Yarn Dust": {
+            "faults": 3,
+            "found": 1.0,
+            "named_right": 0.6667
+          }
+        }
+      }
+    },
+    "F2": {
+      "photos": 52,
+      "simple method": {
+        "photos": 52,
+        "faults": 68,
+        "found": 0.6471,
+        "found_at_half": 0.5441,
+        "marks_right": 0.6364,
+        "balance": 0.6417,
+        "false_alarms_per_photo": 0.4615,
+        "fit": 0.1081,
+        "named_right": null,
+        "found_and_named_right": null,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.5077,
+          0.8029
+        ],
+        "found_at_half_margin": [
+          0.4028,
+          0.7077
+        ],
+        "marks_right_margin": [
+          0.5342,
+          0.7619
+        ],
+        "balance_margin": [
+          0.5276,
+          0.7657
+        ],
+        "marking": {
+          "mark_from": 0.4,
+          "min_area": 0.0032
+        },
+        "by_kind": {
+          "Oil Spot": {
+            "faults": 30,
+            "found": 0.6333,
+            "named_right": 0.0
+          },
+          "Yarn Dust": {
+            "faults": 38,
+            "found": 0.6579,
+            "named_right": 0.0
+          }
+        }
+      },
+      "never saw this factory": {
+        "photos": 52,
+        "faults": 68,
+        "found": 0.4412,
+        "found_at_half": 0.3824,
+        "marks_right": 0.6977,
+        "balance": 0.5405,
+        "false_alarms_per_photo": 0.25,
+        "fit": 0.121,
+        "named_right": 0.0667,
+        "found_and_named_right": 0.0294,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.3012,
+          0.591
+        ],
+        "found_at_half_margin": [
+          0.25,
+          0.5358
+        ],
+        "marks_right_margin": [
+          0.5613,
+          0.8718
+        ],
+        "balance_margin": [
+          0.4282,
+          0.6557
+        ],
+        "named_right_margin": [
+          0.0,
+          0.1854
+        ],
+        "marking": {
+          "mark_from": 0.8,
+          "min_area": 0.0016
+        },
+        "by_kind": {
+          "Oil Spot": {
+            "faults": 30,
+            "found": 0.0,
+            "named_right": null
+          },
+          "Yarn Dust": {
+            "faults": 38,
+            "found": 0.7895,
+            "named_right": 0.0667
+          }
+        }
+      },
+      "saw it (the chosen version)": {
+        "photos": 52,
+        "faults": 68,
+        "found": 0.8235,
+        "found_at_half": 0.4853,
+        "marks_right": 0.871,
+        "balance": 0.8466,
+        "false_alarms_per_photo": 0.1538,
+        "fit": 0.4264,
+        "named_right": 0.9643,
+        "found_and_named_right": 0.7941,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.7104,
+          0.9345
+        ],
+        "found_at_half_margin": [
+          0.3452,
+          0.6429
+        ],
+        "marks_right_margin": [
+          0.7571,
+          0.9818
+        ],
+        "balance_margin": [
+          0.7679,
+          0.9263
+        ],
+        "named_right_margin": [
+          0.9015,
+          1.0
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0004
+        },
+        "by_kind": {
+          "Oil Spot": {
+            "faults": 30,
+            "found": 0.6667,
+            "named_right": 0.95
+          },
+          "Yarn Dust": {
+            "faults": 38,
+            "found": 0.9474,
+            "named_right": 0.9722
+          }
+        }
+      }
+    },
+    "F3": {
+      "photos": 22,
+      "simple method": {
+        "photos": 22,
+        "faults": 24,
+        "found": 0.75,
+        "found_at_half": 0.1667,
+        "marks_right": 0.2222,
+        "balance": 0.3429,
+        "false_alarms_per_photo": 2.8636,
+        "fit": 0.1788,
+        "named_right": null,
+        "found_and_named_right": null,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.6067,
+          0.9091
+        ],
+        "found_at_half_margin": [
+          0.0417,
+          0.3466
+        ],
+        "marks_right_margin": [
+          0.1443,
+          0.3285
+        ],
+        "balance_margin": [
+          0.2373,
+          0.4775
+        ],
+        "marking": {
+          "mark_from": 0.4,
+          "min_area": 0.0032
+        },
+        "by_kind": {
+          "Setup": {
+            "faults": 24,
+            "found": 0.75,
+            "named_right": 0.0
+          }
+        }
+      },
+      "never saw this factory": {
+        "photos": 22,
+        "faults": 24,
+        "found": 0.4167,
+        "found_at_half": 0.1667,
+        "marks_right": 0.2157,
+        "balance": 0.2842,
+        "false_alarms_per_photo": 1.8182,
+        "fit": 0.1486,
+        "named_right": 0.0,
+        "found_and_named_right": 0.0,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.2269,
+          0.6364
+        ],
+        "found_at_half_margin": [
+          0.0417,
+          0.3466
+        ],
+        "marks_right_margin": [
+          0.1081,
+          0.3637
+        ],
+        "balance_margin": [
+          0.1505,
+          0.437
+        ],
+        "named_right_margin": [
+          0.0,
+          0.0
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0008
+        },
+        "by_kind": {
+          "Setup": {
+            "faults": 24,
+            "found": 0.4167,
+            "named_right": 0.0
+          }
+        }
+      },
+      "saw it (the chosen version)": {
+        "photos": 22,
+        "faults": 24,
+        "found": 0.9167,
+        "found_at_half": 0.75,
+        "marks_right": 0.9167,
+        "balance": 0.9167,
+        "false_alarms_per_photo": 0.0909,
+        "fit": 0.5994,
+        "named_right": 1.0,
+        "found_and_named_right": 0.9167,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.7857,
+          1.0
+        ],
+        "found_at_half_margin": [
+          0.5833,
+          0.9091
+        ],
+        "marks_right_margin": [
+          0.8148,
+          1.0
+        ],
+        "balance_margin": [
+          0.8458,
+          1.0
+        ],
+        "named_right_margin": [
+          1.0,
+          1.0
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0004
+        },
+        "by_kind": {
+          "Setup": {
+            "faults": 24,
+            "found": 0.9167,
+            "named_right": 1.0
+          }
+        }
+      }
+    },
+    "F4": {
+      "photos": 105,
+      "simple method": {
+        "photos": 105,
+        "faults": 117,
+        "found": 0.4359,
+        "found_at_half": 0.0256,
+        "marks_right": 0.4262,
+        "balance": 0.431,
+        "false_alarms_per_photo": 0.6667,
+        "fit": 0.1065,
+        "named_right": null,
+        "found_and_named_right": null,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.3391,
+          0.5304
+        ],
+        "found_at_half_margin": [
+          0.0,
+          0.0656
+        ],
+        "marks_right_margin": [
+          0.3143,
+          0.5427
+        ],
+        "balance_margin": [
+          0.3345,
+          0.5151
+        ],
+        "marking": {
+          "mark_from": 0.5,
+          "min_area": 0.0016
+        },
+        "by_kind": {
+          "DropStitch": {
+            "faults": 25,
+            "found": 0.8,
+            "named_right": 0.0
+          },
+          "Hole": {
+            "faults": 23,
+            "found": 0.5652,
+            "named_right": 0.0
+          },
+          "Horizontal LineMark": {
+            "faults": 23,
+            "found": 0.0,
+            "named_right": null
+          },
+          "Slub": {
+            "faults": 19,
+            "found": 0.5263,
+            "named_right": 0.0
+          },
+          "Vertical LineMark": {
+            "faults": 27,
+            "found": 0.2963,
+            "named_right": 0.0
+          }
+        }
+      },
+      "never saw this factory": {
+        "photos": 105,
+        "faults": 117,
+        "found": 0.2906,
+        "found_at_half": 0.0684,
+        "marks_right": 0.3736,
+        "balance": 0.3269,
+        "false_alarms_per_photo": 0.5429,
+        "fit": 0.0384,
+        "named_right": 0.0294,
+        "found_and_named_right": 0.0085,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.2069,
+          0.3729
+        ],
+        "found_at_half_margin": [
+          0.0259,
+          0.1121
+        ],
+        "marks_right_margin": [
+          0.2692,
+          0.5508
+        ],
+        "balance_margin": [
+          0.2424,
+          0.4125
+        ],
+        "named_right_margin": [
+          0.0,
+          0.1053
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0008
+        },
+        "by_kind": {
+          "DropStitch": {
+            "faults": 25,
+            "found": 0.28,
+            "named_right": 0.0
+          },
+          "Hole": {
+            "faults": 23,
+            "found": 0.6957,
+            "named_right": 0.0625
+          },
+          "Horizontal LineMark": {
+            "faults": 23,
+            "found": 0.0435,
+            "named_right": 0.0
+          },
+          "Slub": {
+            "faults": 19,
+            "found": 0.5263,
+            "named_right": 0.0
+          },
+          "Vertical LineMark": {
+            "faults": 27,
+            "found": 0.0,
+            "named_right": null
+          }
+        }
+      },
+      "saw it (the chosen version)": {
+        "photos": 105,
+        "faults": 117,
+        "found": 0.9145,
+        "found_at_half": 0.5128,
+        "marks_right": 0.8583,
+        "balance": 0.8855,
+        "false_alarms_per_photo": 0.1714,
+        "fit": 0.4679,
+        "named_right": 0.9252,
+        "found_and_named_right": 0.8462,
+        "quiet_when_clean": null,
+        "found_margin": [
+          0.8655,
+          0.963
+        ],
+        "found_at_half_margin": [
+          0.4215,
+          0.5951
+        ],
+        "marks_right_margin": [
+          0.7698,
+          0.9328
+        ],
+        "balance_margin": [
+          0.8271,
+          0.9295
+        ],
+        "named_right_margin": [
+          0.8686,
+          0.9722
+        ],
+        "marking": {
+          "mark_from": 0.9,
+          "min_area": 0.0004
+        },
+        "by_kind": {
+          "DropStitch": {
+            "faults": 25,
+            "found": 1.0,
+            "named_right": 0.96
+          },
+          "Hole": {
+            "faults": 23,
+            "found": 0.7826,
+            "named_right": 0.8333
+          },
+          "Horizontal LineMark": {
+            "faults": 23,
+            "found": 0.9565,
+            "named_right": 1.0
+          },
+          "Slub": {
+            "faults": 19,
+            "found": 1.0,
+            "named_right": 0.7895
+          },
+          "Vertical LineMark": {
+            "faults": 27,
+            "found": 0.8519,
+            "named_right": 1.0
+          }
+        }
+      }
+    }
+  }
+}

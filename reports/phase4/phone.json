@@ -1,0 +1,908 @@
+{
+  "made_on": "2026-12-26",
+  "models": {
+    "PyTorch finder": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8966,
+      "found_at_half": 0.5517,
+      "marks_right": 0.8776,
+      "balance": 0.887,
+      "false_alarms_per_photo": 0.1436,
+      "fit": 0.4976,
+      "named_right": 0.9471,
+      "found_and_named_right": 0.8491,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.8502,
+        0.9322
+      ],
+      "found_at_half_margin": [
+        0.483,
+        0.6126
+      ],
+      "marks_right_margin": [
+        0.8181,
+        0.9308
+      ],
+      "balance_margin": [
+        0.847,
+        0.9183
+      ],
+      "named_right_margin": [
+        0.9179,
+        0.9753
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0004
+      },
+      "megabytes": 2.58,
+      "milliseconds": 95.0166
+    },
+    "phone-helped, 384 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8233,
+      "found_at_half": 0.4784,
+      "marks_right": 0.8986,
+      "balance": 0.8593,
+      "false_alarms_per_photo": 0.104,
+      "fit": 0.5338,
+      "named_right": 0.8796,
+      "found_and_named_right": 0.7241,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7629,
+        0.8824
+      ],
+      "found_at_half_margin": [
+        0.4138,
+        0.5464
+      ],
+      "marks_right_margin": [
+        0.8379,
+        0.9488
+      ],
+      "balance_margin": [
+        0.8102,
+        0.9013
+      ],
+      "named_right_margin": [
+        0.8229,
+        0.9242
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0004
+      },
+      "name_from": 0.95,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8796
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8796
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8796
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8796
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9948,
+          "shown_names_right": 0.8842
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9843,
+          "shown_names_right": 0.8936
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9581,
+          "shown_names_right": 0.9126
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9424,
+          "shown_names_right": 0.9222
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9372,
+          "shown_names_right": 0.9218
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.9215,
+          "shown_names_right": 0.9318
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.9058,
+          "shown_names_right": 0.9364
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8639,
+          "shown_names_right": 0.9455
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.8272,
+          "shown_names_right": 0.962
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7749,
+          "shown_names_right": 0.973
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.7068,
+          "shown_names_right": 0.9704
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.4869,
+          "shown_names_right": 0.9892
+        }
+      ],
+      "megabytes": 0.2906,
+      "milliseconds": 10.5815,
+      "side": 384
+    },
+    "phone-helped, 512 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8405,
+      "found_at_half": 0.5216,
+      "marks_right": 0.8721,
+      "balance": 0.856,
+      "false_alarms_per_photo": 0.1386,
+      "fit": 0.5201,
+      "named_right": 0.8974,
+      "found_and_named_right": 0.7543,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7682,
+        0.8987
+      ],
+      "found_at_half_margin": [
+        0.4519,
+        0.5928
+      ],
+      "marks_right_margin": [
+        0.8165,
+        0.9265
+      ],
+      "balance_margin": [
+        0.805,
+        0.9026
+      ],
+      "named_right_margin": [
+        0.8492,
+        0.9382
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0008
+      },
+      "name_from": 0.85,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8974
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8974
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8974
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 0.9949,
+          "shown_names_right": 0.9021
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9795,
+          "shown_names_right": 0.9058
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9692,
+          "shown_names_right": 0.9048
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9538,
+          "shown_names_right": 0.9194
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9333,
+          "shown_names_right": 0.9286
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9128,
+          "shown_names_right": 0.9382
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.8872,
+          "shown_names_right": 0.948
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8718,
+          "shown_names_right": 0.9529
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8564,
+          "shown_names_right": 0.9581
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.8205,
+          "shown_names_right": 0.975
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7692,
+          "shown_names_right": 0.98
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.6923,
+          "shown_names_right": 0.9926
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.4923,
+          "shown_names_right": 1.0
+        }
+      ],
+      "megabytes": 0.2917,
+      "milliseconds": 18.6712,
+      "side": 512
+    },
+    "phone-helped, 640 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8578,
+      "found_at_half": 0.4526,
+      "marks_right": 0.8761,
+      "balance": 0.8668,
+      "false_alarms_per_photo": 0.1386,
+      "fit": 0.4596,
+      "named_right": 0.9196,
+      "found_and_named_right": 0.7888,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7977,
+        0.9123
+      ],
+      "found_at_half_margin": [
+        0.3859,
+        0.5153
+      ],
+      "marks_right_margin": [
+        0.8182,
+        0.9273
+      ],
+      "balance_margin": [
+        0.8186,
+        0.908
+      ],
+      "named_right_margin": [
+        0.8802,
+        0.9521
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0008
+      },
+      "name_from": 0.95,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9196
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9196
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9196
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 0.995,
+          "shown_names_right": 0.9192
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9849,
+          "shown_names_right": 0.9235
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9849,
+          "shown_names_right": 0.9235
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9749,
+          "shown_names_right": 0.9227
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9548,
+          "shown_names_right": 0.9316
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9397,
+          "shown_names_right": 0.9305
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.8995,
+          "shown_names_right": 0.9385
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8844,
+          "shown_names_right": 0.9432
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8492,
+          "shown_names_right": 0.9527
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.8141,
+          "shown_names_right": 0.9568
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7487,
+          "shown_names_right": 0.9732
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.6784,
+          "shown_names_right": 0.9704
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.4774,
+          "shown_names_right": 0.9895
+        }
+      ],
+      "megabytes": 0.2917,
+      "milliseconds": 27.6602,
+      "side": 640
+    },
+    "phone-alone, 384 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8362,
+      "found_at_half": 0.6379,
+      "marks_right": 0.8552,
+      "balance": 0.8456,
+      "false_alarms_per_photo": 0.1584,
+      "fit": 0.6363,
+      "named_right": 0.8814,
+      "found_and_named_right": 0.7371,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7752,
+        0.8929
+      ],
+      "found_at_half_margin": [
+        0.5675,
+        0.7098
+      ],
+      "marks_right_margin": [
+        0.7846,
+        0.9171
+      ],
+      "balance_margin": [
+        0.7961,
+        0.8894
+      ],
+      "named_right_margin": [
+        0.8351,
+        0.9207
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0008
+      },
+      "name_from": 0.8,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8814
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8814
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8814
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8814
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9897,
+          "shown_names_right": 0.8802
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9845,
+          "shown_names_right": 0.8848
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9691,
+          "shown_names_right": 0.8936
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9433,
+          "shown_names_right": 0.9126
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9278,
+          "shown_names_right": 0.9222
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.9072,
+          "shown_names_right": 0.9261
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8557,
+          "shown_names_right": 0.9398
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8299,
+          "shown_names_right": 0.9503
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.7784,
+          "shown_names_right": 0.9801
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7526,
+          "shown_names_right": 0.9863
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.701,
+          "shown_names_right": 0.9926
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.5,
+          "shown_names_right": 1.0
+        }
+      ],
+      "megabytes": 0.2917,
+      "milliseconds": 10.5941,
+      "side": 384
+    },
+    "phone-alone, 512 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8491,
+      "found_at_half": 0.4741,
+      "marks_right": 0.8362,
+      "balance": 0.8426,
+      "false_alarms_per_photo": 0.1881,
+      "fit": 0.5338,
+      "named_right": 0.8782,
+      "found_and_named_right": 0.7457,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7792,
+        0.9046
+      ],
+      "found_at_half_margin": [
+        0.4018,
+        0.5467
+      ],
+      "marks_right_margin": [
+        0.7708,
+        0.8958
+      ],
+      "balance_margin": [
+        0.792,
+        0.8867
+      ],
+      "named_right_margin": [
+        0.8263,
+        0.9181
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0004
+      },
+      "name_from": 0.9,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8782
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8782
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8782
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 0.9949,
+          "shown_names_right": 0.8827
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9848,
+          "shown_names_right": 0.8866
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9695,
+          "shown_names_right": 0.8953
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9645,
+          "shown_names_right": 0.9
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9442,
+          "shown_names_right": 0.914
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9239,
+          "shown_names_right": 0.9286
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.9036,
+          "shown_names_right": 0.9382
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8832,
+          "shown_names_right": 0.954
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.868,
+          "shown_names_right": 0.9649
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.8173,
+          "shown_names_right": 0.9752
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7766,
+          "shown_names_right": 0.9739
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.6751,
+          "shown_names_right": 0.9925
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.533,
+          "shown_names_right": 1.0
+        }
+      ],
+      "megabytes": 0.2917,
+      "milliseconds": 18.6492,
+      "side": 512
+    },
+    "phone-alone, 640 px": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8578,
+      "found_at_half": 0.444,
+      "marks_right": 0.7665,
+      "balance": 0.8096,
+      "false_alarms_per_photo": 0.297,
+      "fit": 0.484,
+      "named_right": 0.9045,
+      "found_and_named_right": 0.7759,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7952,
+        0.9111
+      ],
+      "found_at_half_margin": [
+        0.377,
+        0.5091
+      ],
+      "marks_right_margin": [
+        0.717,
+        0.8222
+      ],
+      "balance_margin": [
+        0.7632,
+        0.8518
+      ],
+      "named_right_margin": [
+        0.8564,
+        0.9415
+      ],
+      "marking": {
+        "mark_from": 0.9,
+        "min_area": 0.0008
+      },
+      "name_from": 0.85,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9045
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9045
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.9045
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 0.995,
+          "shown_names_right": 0.904
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9799,
+          "shown_names_right": 0.9128
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.9799,
+          "shown_names_right": 0.9128
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9598,
+          "shown_names_right": 0.9162
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9347,
+          "shown_names_right": 0.9247
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9196,
+          "shown_names_right": 0.929
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.8995,
+          "shown_names_right": 0.9385
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8844,
+          "shown_names_right": 0.9432
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8492,
+          "shown_names_right": 0.9586
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.809,
+          "shown_names_right": 0.9752
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7487,
+          "shown_names_right": 0.9866
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.6734,
+          "shown_names_right": 0.9925
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.5075,
+          "shown_names_right": 1.0
+        }
+      ],
+      "megabytes": 0.2917,
+      "milliseconds": 27.7875,
+      "side": 640
+    },
+    "phone-helped, 384 px, before shrinking": {
+      "photos": 202,
+      "faults": 232,
+      "found": 0.8276,
+      "found_at_half": 0.6509,
+      "marks_right": 0.8905,
+      "balance": 0.8579,
+      "false_alarms_per_photo": 0.1139,
+      "fit": 0.6334,
+      "named_right": 0.8906,
+      "found_and_named_right": 0.7371,
+      "quiet_when_clean": null,
+      "found_margin": [
+        0.7665,
+        0.8826
+      ],
+      "found_at_half_margin": [
+        0.572,
+        0.7206
+      ],
+      "marks_right_margin": [
+        0.8418,
+        0.94
+      ],
+      "balance_margin": [
+        0.8141,
+        0.8952
+      ],
+      "named_right_margin": [
+        0.8402,
+        0.931
+      ],
+      "marking": {
+        "mark_from": 0.8,
+        "min_area": 0.0016
+      },
+      "name_from": 0.95,
+      "name_limits_tried": [
+        {
+          "name_from": 0.2,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8906
+        },
+        {
+          "name_from": 0.25,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8906
+        },
+        {
+          "name_from": 0.3,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8906
+        },
+        {
+          "name_from": 0.35,
+          "names_shown": 1.0,
+          "shown_names_right": 0.8906
+        },
+        {
+          "name_from": 0.4,
+          "names_shown": 0.9948,
+          "shown_names_right": 0.8953
+        },
+        {
+          "name_from": 0.45,
+          "names_shown": 0.974,
+          "shown_names_right": 0.9144
+        },
+        {
+          "name_from": 0.5,
+          "names_shown": 0.9688,
+          "shown_names_right": 0.9194
+        },
+        {
+          "name_from": 0.55,
+          "names_shown": 0.9583,
+          "shown_names_right": 0.9239
+        },
+        {
+          "name_from": 0.6,
+          "names_shown": 0.9479,
+          "shown_names_right": 0.9231
+        },
+        {
+          "name_from": 0.65,
+          "names_shown": 0.9167,
+          "shown_names_right": 0.9375
+        },
+        {
+          "name_from": 0.7,
+          "names_shown": 0.8958,
+          "shown_names_right": 0.9419
+        },
+        {
+          "name_from": 0.75,
+          "names_shown": 0.8698,
+          "shown_names_right": 0.9461
+        },
+        {
+          "name_from": 0.8,
+          "names_shown": 0.8333,
+          "shown_names_right": 0.9563
+        },
+        {
+          "name_from": 0.85,
+          "names_shown": 0.7812,
+          "shown_names_right": 0.9667
+        },
+        {
+          "name_from": 0.9,
+          "names_shown": 0.6979,
+          "shown_names_right": 0.9776
+        },
+        {
+          "name_from": 0.95,
+          "names_shown": 0.4479,
+          "shown_names_right": 1.0
+        }
+      ],
+      "megabytes": 0.5544,
+      "milliseconds": 10.2473,
+      "side": 384
+    }
+  },
+  "chosen": "phone-helped, 384 px",
+  "close_enough": 0.02,
+  "photos": 202
+}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Mending entries{% endblock %}
+{% block main %}
+<main class="single">
+  <h1>Mending entries{% if lot and entries %} of lot {{ entries[0].inspection.lot.number }}{% endif %}</h1>
+  <nav class="filter" aria-label="Show">
+    {% for value, name in [("", "All"), ("draft", "Drafts"), ("approved", "To mend"), ("mended", "Mended"), ("rejected", "No fault")] %}
+    <a href="/entries?status={{ value }}{% if lot %}&amp;lot={{ lot }}{% endif %}"{% if value == status %} aria-current="true"{% endif %}>{{ name }}</a>
+    {% endfor %}
+  </nav>
+  <div id="problem" aria-live="assertive"></div>
+  {% if entries %}
+  <div class="scroll">
+  <table class="rows">
+    <thead><tr><th>Photo</th><th>Fault</th><th>Work</th><th>Lot</th><th class="amount">Roll</th><th class="amount">Metre</th><th>Decided by</th><th>Status</th><th></th></tr></thead>
+    <tbody>{% for e in entries %}{% include "_row.html" %}{% endfor %}</tbody>
+  </table>
+  </div>
+  {% else %}
+  <p class="quiet">Nothing here yet. <a href="/">Inspect a photo</a> to make the first entry.</p>
+  {% endif %}
+</main>
+{% endblock %}

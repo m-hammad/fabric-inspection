@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# The browser test's driver
+node_modules/
+
+# Settings and secrets (only the example is committed)
+.env
+.env.*
+!.env.example
+# (secrets/ has its own .gitignore)
+
+# Photos and everything made from them: downloaded again by `fabric download`
+data/*
+!data/README.md
+
+# Training runs: checkpoints and logs. The finished models are in models/.
+runs/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

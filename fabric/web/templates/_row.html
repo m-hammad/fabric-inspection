@@ -1,0 +1,17 @@
+<tr>
+  <td><a href="/entries/{{ e.id }}"><img class="thumb" src="/photos/{{ e.inspection_id }}" alt="Entry {{ e.id }}" loading="lazy"></a></td>
+  <td>{{ label(e.kind) }}</td>
+  <td>{{ e.work if e.status != "rejected" else "" }}</td>
+  <td>{{ e.inspection.lot.number }}<small>{{ e.inspection.lot.cloth }}</small></td>
+  <td class="amount">{{ e.inspection.roll }}</td>
+  <td class="amount">{{ e.inspection.metre }}</td>
+  <td>{{ e.decided_by or "" }}</td>
+  <td>{{ {"draft": "Draft", "approved": "To mend", "mended": "Mended", "rejected": "No fault"}[e.status] }}</td>
+  <td>
+    {% if e.status == "approved" %}
+    <button class="plain" hx-post="/entries/{{ e.id }}/mended" hx-target="closest tr" hx-swap="outerHTML">Mended</button>
+    {% elif e.status == "draft" %}
+    <a href="/entries/{{ e.id }}">Decide</a>
+    {% endif %}
+  </td>
+</tr>

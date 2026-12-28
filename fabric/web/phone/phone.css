@@ -1,0 +1,41 @@
+:root { --ink: #17233c; --soft: #58647a; --line: #d5dbe5; --navy: #14264a; --signal: #f2b84b; --wrong: #a3271b; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: #eef1f6; color: var(--ink); font: 17px/1.45 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+h1, h2, p, ul { margin: 0; }
+header { background: var(--navy); color: #fff; padding: 14px 18px 0; }
+header::after {
+  content: ""; display: block; height: 4px; margin: 12px -18px 0;
+  background: repeating-linear-gradient(90deg, var(--signal) 0 14px, transparent 14px 21px);
+}
+h1 { font-size: 20px; }
+#state { color: #c5cfe2; font-size: 15px; }
+main { max-width: 640px; margin: auto; padding: 18px; }
+.take {
+  display: block; padding: 18px; text-align: center; font-size: 19px; font-weight: 600; cursor: pointer;
+  background: var(--navy); color: #fff; border-radius: 4px;
+}
+.take[aria-disabled=true] { opacity: .55; }
+.take input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.take:focus-within { outline: 3px solid var(--signal); outline-offset: 2px; }
+.problem { margin-top: 14px; padding: 12px 14px; background: #fbeae8; border-left: 4px solid var(--wrong); }
+section { margin-top: 20px; }
+canvas { display: block; max-width: 100%; max-height: 62vh; margin: 0 auto 14px; }
+h2 { font-size: 23px; line-height: 1.25; }
+#detail, #no-erp { color: var(--soft); }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 16px; }
+.lot, form button { grid-column: 1 / -1; }
+label { font-size: 15px; color: var(--soft); }
+.take { color: #fff; }
+select, form input {
+  display: block; width: 100%; margin-top: 3px; padding: 11px 10px; font: inherit; color: var(--ink);
+  background: #fff; border: 1px solid #9aa7bd; border-radius: 4px;
+}
+button { font: inherit; cursor: pointer; border-radius: 4px; }
+form button { padding: 14px; font-weight: 600; color: var(--ink); background: var(--signal); border: 0; }
+#waiting { border-top: 1px solid var(--line); padding-top: 16px; }
+#waiting h2 { font-size: 18px; }
+#waiting ul { list-style: none; padding: 0; margin-top: 8px; }
+#waiting li { display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+#waiting li small { display: block; color: var(--wrong); font-size: 14px; }
+#waiting li button { padding: 6px 12px; background: #fff; border: 1px solid #9aa7bd; }

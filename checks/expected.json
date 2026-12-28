@@ -1,0 +1,15 @@
+{
+  "made_on": "2026-12-26",
+  "finder": {
+    "faults": 26,
+    "found": 21,
+    "named_right": 20,
+    "false_alarms": 7
+  },
+  "phone": {
+    "faults": 26,
+    "found": 18,
+    "named_right": 18,
+    "false_alarms": 0
+  }
+}

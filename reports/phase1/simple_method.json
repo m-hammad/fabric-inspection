@@ -1,0 +1,650 @@
+{
+  "made_on": "2026-12-24",
+  "photos": 202,
+  "faults": 232,
+  "found": 0.625,
+  "found_at_half": 0.2629,
+  "marks_right": 0.4128,
+  "balance": 0.4972,
+  "false_alarms_per_photo": 1.0,
+  "fit": 0.1598,
+  "named_right": null,
+  "found_and_named_right": null,
+  "quiet_when_clean": null,
+  "found_margin": [
+    0.5551,
+    0.6957
+  ],
+  "found_at_half_margin": [
+    0.2026,
+    0.3235
+  ],
+  "marks_right_margin": [
+    0.3489,
+    0.4769
+  ],
+  "balance_margin": [
+    0.434,
+    0.5615
+  ],
+  "marking": {
+    "mark_from": 0.4,
+    "min_area": 0.0032
+  },
+  "by_kind": {
+    "DropStitch": {
+      "faults": 25,
+      "found": 0.88,
+      "named_right": 0.0
+    },
+    "Hole": {
+      "faults": 23,
+      "found": 0.6087,
+      "named_right": 0.0
+    },
+    "Horizontal LineMark": {
+      "faults": 23,
+      "found": 0.087,
+      "named_right": 0.0
+    },
+    "Knot": {
+      "faults": 20,
+      "found": 0.5,
+      "named_right": 0.0
+    },
+    "Oil Spot": {
+      "faults": 30,
+      "found": 0.6333,
+      "named_right": 0.0
+    },
+    "Setup": {
+      "faults": 24,
+      "found": 0.75,
+      "named_right": 0.0
+    },
+    "Slub": {
+      "faults": 19,
+      "found": 0.7368,
+      "named_right": 0.0
+    },
+    "Vertical LineMark": {
+      "faults": 27,
+      "found": 0.6667,
+      "named_right": 0.0
+    },
+    "Yarn Dust": {
+      "faults": 41,
+      "found": 0.6829,
+      "named_right": 0.0
+    }
+  },
+  "limits_tried": [
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0001,
+      "found": 0.444,
+      "marks_right": 0.0119,
+      "balance": 0.0231,
+      "false_alarms_per_photo": 42.4604,
+      "fit": 0.0815
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0002,
+      "found": 0.444,
+      "marks_right": 0.0169,
+      "balance": 0.0325,
+      "false_alarms_per_photo": 29.6931,
+      "fit": 0.0817
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0004,
+      "found": 0.444,
+      "marks_right": 0.0258,
+      "balance": 0.0487,
+      "false_alarms_per_photo": 19.2772,
+      "fit": 0.0821
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0008,
+      "found": 0.4353,
+      "marks_right": 0.0409,
+      "balance": 0.0748,
+      "false_alarms_per_photo": 11.7277,
+      "fit": 0.0827
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0016,
+      "found": 0.4353,
+      "marks_right": 0.0636,
+      "balance": 0.1109,
+      "false_alarms_per_photo": 7.3663,
+      "fit": 0.0833
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0032,
+      "found": 0.431,
+      "marks_right": 0.1003,
+      "balance": 0.1627,
+      "false_alarms_per_photo": 4.4406,
+      "fit": 0.0841
+    },
+    {
+      "mark_from": 0.2,
+      "min_area": 0.0064,
+      "found": 0.3922,
+      "marks_right": 0.1417,
+      "balance": 0.2082,
+      "false_alarms_per_photo": 2.7277,
+      "fit": 0.085
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0001,
+      "found": 0.8534,
+      "marks_right": 0.0268,
+      "balance": 0.0521,
+      "false_alarms_per_photo": 35.3515,
+      "fit": 0.1617
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0002,
+      "found": 0.8534,
+      "marks_right": 0.0413,
+      "balance": 0.0788,
+      "false_alarms_per_photo": 22.6287,
+      "fit": 0.1632
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0004,
+      "found": 0.8362,
+      "marks_right": 0.0661,
+      "balance": 0.1224,
+      "false_alarms_per_photo": 13.5099,
+      "fit": 0.1654
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0008,
+      "found": 0.8319,
+      "marks_right": 0.1076,
+      "balance": 0.1905,
+      "false_alarms_per_photo": 7.8861,
+      "fit": 0.168
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0016,
+      "found": 0.8276,
+      "marks_right": 0.1721,
+      "balance": 0.2849,
+      "false_alarms_per_photo": 4.5495,
+      "fit": 0.1708
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0032,
+      "found": 0.7802,
+      "marks_right": 0.2511,
+      "balance": 0.3799,
+      "false_alarms_per_photo": 2.6436,
+      "fit": 0.1733
+    },
+    {
+      "mark_from": 0.3,
+      "min_area": 0.0064,
+      "found": 0.6595,
+      "marks_right": 0.3233,
+      "balance": 0.4339,
+      "false_alarms_per_photo": 1.5644,
+      "fit": 0.1719
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0001,
+      "found": 0.7629,
+      "marks_right": 0.1434,
+      "balance": 0.2415,
+      "false_alarms_per_photo": 5.1733,
+      "fit": 0.1644
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0002,
+      "found": 0.7629,
+      "marks_right": 0.1738,
+      "balance": 0.2831,
+      "false_alarms_per_photo": 4.1188,
+      "fit": 0.1643
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0004,
+      "found": 0.75,
+      "marks_right": 0.2281,
+      "balance": 0.3498,
+      "false_alarms_per_photo": 2.8812,
+      "fit": 0.1641
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0008,
+      "found": 0.7155,
+      "marks_right": 0.2789,
+      "balance": 0.4014,
+      "false_alarms_per_photo": 2.099,
+      "fit": 0.1635
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0016,
+      "found": 0.681,
+      "marks_right": 0.3399,
+      "balance": 0.4534,
+      "false_alarms_per_photo": 1.5,
+      "fit": 0.1624
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0032,
+      "found": 0.625,
+      "marks_right": 0.4128,
+      "balance": 0.4972,
+      "false_alarms_per_photo": 1.0,
+      "fit": 0.1598
+    },
+    {
+      "mark_from": 0.4,
+      "min_area": 0.0064,
+      "found": 0.4698,
+      "marks_right": 0.4054,
+      "balance": 0.4352,
+      "false_alarms_per_photo": 0.7624,
+      "fit": 0.1502
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0001,
+      "found": 0.6379,
+      "marks_right": 0.2317,
+      "balance": 0.34,
+      "false_alarms_per_photo": 2.4455,
+      "fit": 0.122
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0002,
+      "found": 0.6293,
+      "marks_right": 0.2552,
+      "balance": 0.3631,
+      "false_alarms_per_photo": 2.1238,
+      "fit": 0.1218
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0004,
+      "found": 0.6207,
+      "marks_right": 0.3159,
+      "balance": 0.4187,
+      "false_alarms_per_photo": 1.5545,
+      "fit": 0.1211
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0008,
+      "found": 0.5733,
+      "marks_right": 0.3631,
+      "balance": 0.4446,
+      "false_alarms_per_photo": 1.1634,
+      "fit": 0.1198
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0016,
+      "found": 0.5345,
+      "marks_right": 0.431,
+      "balance": 0.4772,
+      "false_alarms_per_photo": 0.8168,
+      "fit": 0.1173
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0032,
+      "found": 0.4698,
+      "marks_right": 0.4681,
+      "balance": 0.469,
+      "false_alarms_per_photo": 0.6188,
+      "fit": 0.1135
+    },
+    {
+      "mark_from": 0.5,
+      "min_area": 0.0064,
+      "found": 0.3578,
+      "marks_right": 0.4689,
+      "balance": 0.4059,
+      "false_alarms_per_photo": 0.4653,
+      "fit": 0.1052
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0001,
+      "found": 0.4698,
+      "marks_right": 0.2337,
+      "balance": 0.3121,
+      "false_alarms_per_photo": 1.6881,
+      "fit": 0.0839
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0002,
+      "found": 0.4655,
+      "marks_right": 0.2634,
+      "balance": 0.3365,
+      "false_alarms_per_photo": 1.4257,
+      "fit": 0.0837
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0004,
+      "found": 0.4483,
+      "marks_right": 0.3143,
+      "balance": 0.3695,
+      "false_alarms_per_photo": 1.0693,
+      "fit": 0.0831
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0008,
+      "found": 0.4224,
+      "marks_right": 0.3563,
+      "balance": 0.3866,
+      "false_alarms_per_photo": 0.8317,
+      "fit": 0.082
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0016,
+      "found": 0.3879,
+      "marks_right": 0.4028,
+      "balance": 0.3952,
+      "false_alarms_per_photo": 0.6238,
+      "fit": 0.0807
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0032,
+      "found": 0.3276,
+      "marks_right": 0.4226,
+      "balance": 0.3691,
+      "false_alarms_per_photo": 0.4802,
+      "fit": 0.0765
+    },
+    {
+      "mark_from": 0.6,
+      "min_area": 0.0064,
+      "found": 0.25,
+      "marks_right": 0.4492,
+      "balance": 0.3212,
+      "false_alarms_per_photo": 0.3218,
+      "fit": 0.0683
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0001,
+      "found": 0.2931,
+      "marks_right": 0.2913,
+      "balance": 0.2922,
+      "false_alarms_per_photo": 0.8069,
+      "fit": 0.0444
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0002,
+      "found": 0.2931,
+      "marks_right": 0.3206,
+      "balance": 0.3062,
+      "false_alarms_per_photo": 0.703,
+      "fit": 0.0443
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0004,
+      "found": 0.2888,
+      "marks_right": 0.3771,
+      "balance": 0.3271,
+      "false_alarms_per_photo": 0.5396,
+      "fit": 0.0439
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0008,
+      "found": 0.2543,
+      "marks_right": 0.3841,
+      "balance": 0.306,
+      "false_alarms_per_photo": 0.4604,
+      "fit": 0.0432
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0016,
+      "found": 0.2371,
+      "marks_right": 0.4154,
+      "balance": 0.3019,
+      "false_alarms_per_photo": 0.3762,
+      "fit": 0.0421
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0032,
+      "found": 0.1853,
+      "marks_right": 0.4316,
+      "balance": 0.2593,
+      "false_alarms_per_photo": 0.2673,
+      "fit": 0.0385
+    },
+    {
+      "mark_from": 0.7,
+      "min_area": 0.0064,
+      "found": 0.1121,
+      "marks_right": 0.3636,
+      "balance": 0.1713,
+      "false_alarms_per_photo": 0.2079,
+      "fit": 0.0296
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0001,
+      "found": 0.1293,
+      "marks_right": 0.2564,
+      "balance": 0.1719,
+      "false_alarms_per_photo": 0.4307,
+      "fit": 0.0155
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0002,
+      "found": 0.1293,
+      "marks_right": 0.2857,
+      "balance": 0.178,
+      "false_alarms_per_photo": 0.3713,
+      "fit": 0.0154
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0004,
+      "found": 0.1293,
+      "marks_right": 0.3261,
+      "balance": 0.1852,
+      "false_alarms_per_photo": 0.3069,
+      "fit": 0.0152
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0008,
+      "found": 0.1078,
+      "marks_right": 0.3378,
+      "balance": 0.1634,
+      "false_alarms_per_photo": 0.2426,
+      "fit": 0.0147
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0016,
+      "found": 0.0905,
+      "marks_right": 0.3962,
+      "balance": 0.1474,
+      "false_alarms_per_photo": 0.1584,
+      "fit": 0.0137
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0032,
+      "found": 0.0776,
+      "marks_right": 0.4091,
+      "balance": 0.1304,
+      "false_alarms_per_photo": 0.1287,
+      "fit": 0.0131
+    },
+    {
+      "mark_from": 0.8,
+      "min_area": 0.0064,
+      "found": 0.056,
+      "marks_right": 0.4333,
+      "balance": 0.0992,
+      "false_alarms_per_photo": 0.0842,
+      "fit": 0.0107
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0001,
+      "found": 0.0172,
+      "marks_right": 0.1667,
+      "balance": 0.0312,
+      "false_alarms_per_photo": 0.099,
+      "fit": 0.0013
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0002,
+      "found": 0.0172,
+      "marks_right": 0.1818,
+      "balance": 0.0315,
+      "false_alarms_per_photo": 0.0891,
+      "fit": 0.0013
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0004,
+      "found": 0.0172,
+      "marks_right": 0.1818,
+      "balance": 0.0315,
+      "false_alarms_per_photo": 0.0891,
+      "fit": 0.0013
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0008,
+      "found": 0.0172,
+      "marks_right": 0.2,
+      "balance": 0.0317,
+      "false_alarms_per_photo": 0.0792,
+      "fit": 0.0013
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0016,
+      "found": 0.0086,
+      "marks_right": 0.1538,
+      "balance": 0.0163,
+      "false_alarms_per_photo": 0.0545,
+      "fit": 0.0008
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0032,
+      "found": 0.0086,
+      "marks_right": 0.2222,
+      "balance": 0.0166,
+      "false_alarms_per_photo": 0.0347,
+      "fit": 0.0007
+    },
+    {
+      "mark_from": 0.9,
+      "min_area": 0.0064,
+      "found": 0.0086,
+      "marks_right": 0.6667,
+      "balance": 0.017,
+      "false_alarms_per_photo": 0.005,
+      "fit": 0.0007
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0001,
+      "found": 0.0,
+      "marks_right": 0.0,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0099,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0002,
+      "found": 0.0,
+      "marks_right": 0.0,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.005,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0004,
+      "found": 0.0,
+      "marks_right": null,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0008,
+      "found": 0.0,
+      "marks_right": null,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0016,
+      "found": 0.0,
+      "marks_right": null,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0032,
+      "found": 0.0,
+      "marks_right": null,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0,
+      "fit": 0.0
+    },
+    {
+      "mark_from": 0.95,
+      "min_area": 0.0064,
+      "found": 0.0,
+      "marks_right": null,
+      "balance": 0.0,
+      "false_alarms_per_photo": 0.0,
+      "fit": 0.0
+    }
+  ]
+}

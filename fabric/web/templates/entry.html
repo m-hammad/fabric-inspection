@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block title %}Entry {{ entry.id }}{% endblock %}
+{% block main %}
+<main class="single">
+  <h1>Mending entry {{ entry.id }}</h1>
+  <div id="problem" aria-live="assertive"></div>
+  {% include "_result.html" %}
+</main>
+{% endblock %}

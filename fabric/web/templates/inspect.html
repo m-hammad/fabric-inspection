@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block title %}Inspect{% endblock %}
+{% block main %}
+<div class="columns">
+  <main>
+    <h1>Inspect a photo</h1>
+    <form class="inspect" hx-post="/inspect" hx-encoding="multipart/form-data" hx-target="#result" hx-disabled-elt="find button" hx-indicator="#working">
+      <div class="field lot">
+        <label for="lot">Lot</label>
+        <select id="lot" name="lot_id" required>
+          {% for lot in lots %}
+          <option value="{{ lot.id }}" data-rolls="{{ lot.rolls }}" data-metres="{{ lot.metres_per_roll }}">{{ lot.number }}, {{ lot.cloth }} ({{ lot.supplier.name }})</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="roll">Roll</label>
+        <input id="roll" name="roll" type="number" min="1" value="1" required>
+      </div>
+      <div class="field">
+        <label for="metre">Metre</label>
+        <input id="metre" name="metre" type="number" min="0" step="0.1" value="0" required>
+      </div>
+      <div class="field file">
+        <label for="photo">Photo of the cloth</label>
+        <input id="photo" name="photo" type="file" accept="image/jpeg,image/png,image/webp" required>
+      </div>
+      <button class="main">Inspect</button>
+    </form>
+    <div id="problem" aria-live="assertive"></div>
+    <p id="working" class="working" role="status">Looking at the photo…</p>
+    <div id="result" aria-live="polite"></div>
+  </main>
+
+  {# After every photo and every decision, this list is fetched again (see "drafts-changed"). #}
+  <aside hx-get="/" hx-select="aside" hx-swap="outerHTML" hx-trigger="drafts-changed from:body">
+    <h2>Waiting for a decision</h2>
+    {% if drafts %}
+    <ul class="drafts">
+      {% for e in drafts %}
+      <li><a href="/entries/{{ e.id }}">
+        <img src="/photos/{{ e.inspection_id }}" alt="" loading="lazy">
+        <span>{{ label(e.kind) }}<small>{{ e.inspection.lot.number }}, roll {{ e.inspection.roll }}, {{ e.inspection.metre }} m</small></span>
+      </a></li>
+      {% endfor %}
+    </ul>
+    <p><a href="/entries?status=draft">All drafts</a></p>
+    {% else %}
+    <p class="quiet">No drafts are waiting.</p>
+    {% endif %}
+  </aside>
+</div>
+{% endblock %}

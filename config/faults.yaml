@@ -1,0 +1,42 @@
+# The nine kinds of fault in the BDFD9 photo set, in its own order: the models use this order too.
+#
+# "looks_like" is shortened from the photo set's description. "work" is what the app suggests to
+# the menders. It is this project's own assumption: check it with someone who mends cloth before
+# relying on it. A person can choose something else for every entry.
+faults:
+  DropStitch:
+    label: Dropped stitch
+    looks_like: a lost loop that runs up the knitting like a ladder
+    work: mend
+  Hole:
+    label: Hole
+    looks_like: a hole right through the cloth
+    work: cut out
+  Horizontal LineMark:
+    label: Line across the cloth
+    looks_like: a line across the cloth, from a machine fault
+    work: check
+  Knot:
+    label: Knot
+    looks_like: a yarn knot that sticks out
+    work: mend
+  Oil Spot:
+    label: Oil spot
+    looks_like: a machine oil stain with an uneven edge
+    work: clean
+  Setup:
+    label: Setup fault
+    looks_like: an opening or a distortion from setting up the loom
+    work: cut out
+  Slub:
+    label: Slub
+    looks_like: a thick place in the yarn
+    work: mend
+  Vertical LineMark:
+    label: Line along the cloth
+    looks_like: a line along the cloth, from a machine fault
+    work: check
+  Yarn Dust:
+    label: Yarn dust
+    looks_like: fluff or lint caught in the surface
+    work: clean

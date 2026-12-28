@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="htmx-config" content='{"includeIndicatorStyles": false, "allowEval": false, "selfRequestsOnly": true, "responseHandling": [{"code": "204", "swap": false}, {"code": "[23]..", "swap": true}, {"code": "422", "swap": true}, {"code": "[45]..", "swap": false, "error": true}]}'>
+  <title>{% block title %}{% endblock %} · Fabric inspection</title>
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/htmx.min.js" defer></script>
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="top">
+    <a class="name" href="/">Fabric inspection</a>
+    <nav aria-label="Pages">
+      {% for path, name in [("/", "Inspect"), ("/entries", "Mending entries"), ("/lots", "Unmended lots"), ("/model", "The model")] %}
+      <a href="{{ path }}"{% if here == path or (path != "/" and here.startswith(path)) %} aria-current="page"{% endif %}>{{ name }}</a>
+      {% endfor %}
+      <a href="/phone/">Phone page</a>
+    </nav>
+    <form class="signin" method="post" action="/person">
+      <label for="person">Working as</label>
+      <select id="person" name="number" data-submit-on-change>
+        {% for p in people %}
+        <option value="{{ loop.index0 }}"{% if p == person %} selected{% endif %}>{{ p }}</option>
+        {% endfor %}
+      </select>
+      <noscript><button>Switch</button></noscript>
+    </form>
+  </div>
+</header>
+{% block main %}{% endblock %}
+</body>
+</html>

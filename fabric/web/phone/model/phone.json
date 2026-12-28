@@ -1,0 +1,33 @@
+{
+  "version": "phone-2026-12-26",
+  "input_side": 384,
+  "map_side": 96,
+  "names": [
+    "DropStitch",
+    "Hole",
+    "Horizontal LineMark",
+    "Knot",
+    "Oil Spot",
+    "Setup",
+    "Slub",
+    "Vertical LineMark",
+    "Yarn Dust"
+  ],
+  "labels": {
+    "DropStitch": "Dropped stitch",
+    "Hole": "Hole",
+    "Horizontal LineMark": "Line across the cloth",
+    "Knot": "Knot",
+    "Oil Spot": "Oil spot",
+    "Setup": "Setup fault",
+    "Slub": "Slub",
+    "Vertical LineMark": "Line along the cloth",
+    "Yarn Dust": "Yarn dust"
+  },
+  "mark_from": 0.9,
+  "min_area": 0.0004,
+  "name_from": 0.95,
+  "darkest_ok": 35.0,
+  "brightest_ok": 245.0,
+  "least_sharp_ok": 4.0
+}

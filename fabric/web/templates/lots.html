@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}Unmended lots{% endblock %}
+{% block main %}
+<main class="single">
+  <h1>Unmended lots</h1>
+  <p class="lead">Lots with faults that nobody has mended yet, the longest-waiting first.</p>
+  {% if rows %}
+  <div class="scroll">
+  <table class="rows">
+    <thead><tr><th>Lot</th><th>Cloth</th><th>Supplier</th><th>Received</th><th class="amount">Drafts</th><th class="amount">To mend</th><th class="amount">Days waiting</th></tr></thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td><a href="/entries?lot={{ r.lot.id }}">{{ r.lot.number }}</a></td>
+        <td>{{ r.lot.cloth }}</td>
+        <td>{{ r.lot.supplier.name }}</td>
+        <td>{{ r.lot.received_on.day }} {{ r.lot.received_on.strftime("%b %Y") }}</td>
+        <td class="amount">{{ r.drafts }}</td>
+        <td class="amount">{{ r.to_mend }}</td>
+        <td class="amount">{{ days_waiting(r.oldest, today) }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <p class="quiet">Every fault found so far is mended.</p>
+  {% endif %}
+</main>
+{% endblock %}

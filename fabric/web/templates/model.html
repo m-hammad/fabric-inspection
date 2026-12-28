@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}The model{% endblock %}
+{% macro of_100(value) %}{{ (value * 100) | round | int }} of 100{% endmacro %}
+{% block main %}
+<main class="single about">
+  <h1>The model</h1>
+  <p class="lead">Version {{ limits.version }}. It marks places that look like a fault and suggests a name. A person decides about every entry.</p>
+
+  {% if summary %}
+  {% set s = summary.ours %}
+  <h2>How good is it?</h2>
+  <p>On {{ summary.photos.ours }} test photos that played no part in building it:</p>
+  <ul>
+    <li>It finds {{ of_100(s.found) }} faults. The margin of error goes from {{ (s.found_margin[0] * 100) | round | int }} to {{ (s.found_margin[1] * 100) | round | int }}. A simple method without learning finds {{ of_100(summary.simple.found) }}.</li>
+    <li>{{ of_100(s.marks_right) }} marks lie on a fault. The others are false alarms: {{ "%.1f" | format(s.false_alarms_per_photo) }} per photo.</li>
+    <li>It shows a name for {{ of_100(s.names_shown) }} faults that it finds, and {{ of_100(s.shown_names_right) }} shown names are right. For the rest it says that it isn't sure.</li>
+  </ul>
+
+  <h2>When not to trust it</h2>
+  <ul>
+    <li><b>Cloth from another factory.</b> The test photos come from the same four factories as the training photos. On a second set of photos, with other factories and other cloth, it finds {{ of_100(summary.second_set.found) }} faults and leaves {{ of_100(summary.second_set.quiet_when_clean) }} photos of faultless cloth unmarked. Of the names it shows there, {{ of_100(summary.second_set.shown_names_right) }} are right.</li>
+    <li><b>No mark doesn't mean no fault.</b> Look at the cloth yourself. If the model missed something, drag a box around it.</li>
+    <li><b>Faults it doesn't know.</b> It knows nine kinds. It gives any other fault one of these nine names, or says that it isn't sure.</li>
+    <li><b>The suggested work</b> (mend, clean, cut out, check) is this project's own assumption, not a rule from a mending room.</li>
+  </ul>
+
+  <h2>Every kind of fault</h2>
+  <div class="scroll">
+  <table class="rows">
+    <thead><tr><th>Fault</th><th>Looks like</th><th class="amount">In the test</th><th class="amount">Found</th><th class="amount">Named right</th></tr></thead>
+    <tbody>
+      {% for name, row in summary.by_kind.items() %}
+      <tr>
+        <td>{{ label(name) }}</td>
+        <td>{{ kinds()[name].looks_like }}</td>
+        <td class="amount">{{ row.faults }}</td>
+        <td class="amount">{{ (row.found * 100) | round | int }}%</td>
+        <td class="amount">{% if row.named_right is not none %}{{ (row.named_right * 100) | round | int }}%{% endif %}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p>With so few photos of each kind, the shares in this table are only a rough guide.</p>
+  {% else %}
+  <p>The final test hasn't been run for this version yet.</p>
+  {% endif %}
+
+  <h2>Its limits</h2>
+  <p>A place is marked when the model is at least {{ (limits.mark_from * 100) | round | int }}% sure that it is a fault. A name is shown from {{ (limits.name_from * 100) | round | int }}% on. Both limits were chosen on photos that aren't part of the test.</p>
+</main>
+{% endblock %}

@@ -1,0 +1,85 @@
+[project]
+name = "fabric-inspection"
+version = "0.1.0"
+description = "Finds faults in photos of cloth and drafts the mending entry in a small textile ERP"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+# What the running app needs. PyTorch and TensorFlow are only needed for training: see the groups.
+dependencies = [
+    "alembic==1.20.1",
+    "fastapi==0.168.3",
+    "jinja2==3.1.6",
+    "numpy==2.5.5",
+    "onnxruntime==1.32.0",
+    "opencv-python-headless==5.1.0.95",
+    "pillow==13.0.0",
+    "psycopg[binary]==3.3.10",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.4",
+    "python-multipart==0.0.36",
+    "pyyaml==6.0.5",
+    "sqlalchemy==2.1.10",
+    "typer==0.29.4",
+    "uvicorn[standard]==0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx==0.29.0",
+    "pytest==9.2.0",
+    "ruff==0.17.8",
+]
+# The fault finder: training, testing and export.
+train = [
+    "onnx==1.24.0",
+    "onnxscript==0.7.2",
+    "torch==2.16.0",
+    "torchvision==0.29.2",
+]
+# Runs the finished phone model in Python, for `fabric check-model`.
+litert = [
+    "ai-edge-litert==2.5.0",
+]
+# The small model for the phone: training and shrinking.
+phone = [
+    { include-group = "litert" },
+    "tensorflow==2.22.1",
+]
+
+[project.scripts]
+fabric = "fabric.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["fabric"]
+
+# On Linux the normal PyTorch download brings several GB of graphics card libraries. This project
+# only needs the version for ordinary processors (which is what Windows gets anyway).
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["data/*"]  # the photo folder at the top, not the code in fabric/data
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "db: needs the test database (docker compose up -d test-db)",
+    "train: needs PyTorch (uv sync --group train)",
+    "phone: needs TensorFlow (uv sync --group phone)",
+]

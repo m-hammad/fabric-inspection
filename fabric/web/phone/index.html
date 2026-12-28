@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14264a">
+  <title>Fabric inspection on the phone</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="phone.css">
+  <script src="phone.js" type="module"></script>
+</head>
+<body>
+<header>
+  <h1>Fabric inspection</h1>
+  <p id="state" role="status">Getting ready…</p>
+</header>
+<main>
+  <label class="take" id="take" aria-disabled="true">
+    <input id="camera" type="file" accept="image/*" capture="environment" disabled>
+    <span id="take-text">Take a photo</span>
+  </label>
+  <p id="problem" class="problem" role="alert" hidden></p>
+
+  <section id="result" hidden>
+    <canvas id="photo" role="img" aria-label="The photo with the marked places"></canvas>
+    <h2 id="answer"></h2>
+    <p id="detail"></p>
+    <form id="place">
+      <div class="lot"><label for="lot">Lot</label><select id="lot" required></select></div>
+      <div><label for="roll">Roll</label><input id="roll" type="number" inputmode="numeric" min="1" value="1" required></div>
+      <div><label for="metre">Metre</label><input id="metre" type="number" inputmode="decimal" min="0" step="0.1" value="0" required></div>
+      <button>Send to the ERP</button>
+    </form>
+    <p id="no-erp" hidden>This phone hasn't been connected to the ERP yet, so there is no list of lots. You can still inspect photos.</p>
+  </section>
+
+  <section id="waiting" hidden>
+    <h2 id="waiting-title"></h2>
+    <ul id="waiting-list"></ul>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+{% macro kind_field(chosen) %}
+<label for="kind-{{ i.id }}">Fault</label>
+<select id="kind-{{ i.id }}" name="kind" required>
+  <option value="">Choose the fault</option>
+  {% for k in kinds().values() %}<option value="{{ k.name }}" data-work="{{ k.work }}"{% if k.name == chosen %} selected{% endif %}>{{ k.label }}</option>{% endfor %}
+</select>
+{% endmacro %}
+
+{% macro missed() %}
+<form hx-post="/inspections/{{ i.id }}/missed" hx-target="closest article" hx-swap="outerHTML" hx-disabled-elt="find button">
+  <input type="hidden" name="box" value="">
+  {{ kind_field(none) }}
+  <div class="buttons"><button class="main">Add to the mending list</button></div>
+</form>
+{% endmacro %}
+
+{% set status = entry.status if entry else "clean" %}
+<article class="result" id="inspection-{{ i.id }}">
+  <figure class="photo{% if status in ("clean", "rejected") %} can-draw{% endif %}"><div class="cloth">
+    <img src="/photos/{{ i.id }}" alt="The inspected cloth" width="{{ i.width }}" height="{{ i.height }}">
+    <svg viewBox="0 0 {{ i.width }} {{ i.height }}" aria-hidden="true">
+      {% for m in outlines %}
+      {% set points %}{% for x, y in m.outline %}{{ (x * i.width) | round(1) }},{{ (y * i.height) | round(1) }} {% endfor %}{% endset %}
+      <polygon class="casing" points="{{ points }}"/>
+      <polygon class="mark{% if not m.sure %} unsure{% endif %}" points="{{ points }}"/>
+      {% endfor %}
+    </svg>
+  </div></figure>
+
+  <div class="decision">
+    <p class="where">{{ i.lot.number }}, roll {{ i.roll }}, {{ i.metre }} m</p>
+    {% if status == "clean" %}
+    <h2>No fault found</h2>
+    <p>If you see one, drag a box around it on the photo and say what it is.</p>
+    {{ missed() }}
+
+    {% elif status == "draft" %}
+    {% set first = i.marks[0] %}
+    {% if first.sure %}
+    <h2>{{ label(entry.kind) }}</h2>
+    <p>The model is {{ (first.name_certainty * 100) | round | int }}% sure.
+    {% else %}
+    <h2>Which fault is this?</h2>
+    <p>The model marked a place, but it isn't sure what it is.
+    {% endif %}
+    {% if i.marks | length > 1 %}It marked {{ i.marks | length }} places; the largest one gives the name.{% endif %}</p>
+    <form hx-post="/entries/{{ entry.id }}/approve" hx-target="closest article" hx-swap="outerHTML" hx-disabled-elt="find button">
+      {{ kind_field(entry.kind) }}
+      <label for="work-{{ entry.id }}">Work for the menders</label>
+      <select id="work-{{ entry.id }}" name="work">
+        {% for w in works %}<option{% if w == entry.work %} selected{% endif %}>{{ w }}</option>{% endfor %}
+      </select>
+      <div class="buttons">
+        <button class="main">Approve</button>
+        <button type="button" class="plain" hx-post="/entries/{{ entry.id }}/no-fault" hx-target="closest article" hx-swap="outerHTML" hx-disabled-elt="this">There is no fault</button>
+      </div>
+    </form>
+
+    {% elif status == "rejected" %}
+    <h2>No fault</h2>
+    <p>Decided by {{ entry.decided_by }}. If the real fault is somewhere else on the photo, drag a box around it.</p>
+    {{ missed() }}
+
+    {% else %}
+    <h2>{{ label(entry.kind) }}</h2>
+    <p>{% if status == "mended" %}Mended by {{ entry.mended_by }}.{% else %}To {{ entry.work }}. Approved by {{ entry.decided_by }}.{% endif %}</p>
+    <p><a href="/entries?lot={{ i.lot_id }}">All entries of this lot</a></p>
+    {% endif %}
+
+    <p class="small">Model {{ i.model }}, {{ "%.1f" | format(i.seconds) }} seconds. Photo by {{ i.inspector }}{% if i.source == "phone" %}, sent from the phone page{% endif %}.</p>
+  </div>
+</article>

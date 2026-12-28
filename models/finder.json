@@ -1,0 +1,18 @@
+{
+  "version": "moved-1-2026-12-26",
+  "names": [
+    "DropStitch",
+    "Hole",
+    "Horizontal LineMark",
+    "Knot",
+    "Oil Spot",
+    "Setup",
+    "Slub",
+    "Vertical LineMark",
+    "Yarn Dust"
+  ],
+  "longer_side": 768,
+  "mark_from": 0.9,
+  "name_from": 0.7,
+  "min_area": 0.0004
+}

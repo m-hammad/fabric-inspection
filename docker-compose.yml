@@ -1,0 +1,124 @@
+# Everything: `docker compose up --build`, then open http://localhost:8005.
+# No setup needed: the database password is made on first start (init-secrets, kept in the
+# git-ignored `secrets` folder) and .env is optional (it only changes settings).
+#   web       http://localhost:8005         the ERP pages and the API (/docs)
+#             http://localhost:8005/phone/  the phone page
+#   postgres  localhost:5438                lots, inspections, mending entries, corrections
+# People's corrections as training examples in data/corrections: `docker compose run --rm learn`.
+# Optional: `docker compose up -d test-db` starts an empty, throwaway database for the tests.
+name: fabric-inspection
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: docker/app.Dockerfile
+  image: fabric-inspection-app:latest
+  env_file:
+    - path: .env
+      required: false  # every setting has a default; .env only changes them
+  environment: &app-env
+    DB_HOST: postgres
+    DB_PORT: "5432"
+    SECRETS_DIR: /run/secrets
+  volumes:
+    - ./secrets:/run/secrets:ro
+    - uploads:/app/data/uploads
+
+services:
+  # Makes the password if it is missing (random, never printed) before anything else starts.
+  init-secrets:
+    <<: *app
+    user: root  # to hand the file to the folder's owner and the app's group (Linux)
+    command: ["fabric", "init-secrets", "--folder", "/run/secrets"]
+    restart: "no"
+    volumes:
+      - ./secrets:/run/secrets
+
+  postgres:
+    image: postgres:16-alpine
+    command: ["postgres", "-c", "log_error_verbosity=terse"]
+    environment:
+      POSTGRES_DB: fabric
+      POSTGRES_USER: fabric
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./secrets:/run/secrets:ro
+    depends_on:
+      init-secrets:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:5438:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U fabric -d fabric"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  migrate:
+    <<: *app
+    command: ["fabric", "migrate"]
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # Made-up suppliers and lots, only when there are none yet.
+  seed:
+    <<: *app
+    command: ["fabric", "seed"]
+    restart: "no"
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  web:
+    <<: *app
+    command: ["uvicorn", "fabric.web.app:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "127.0.0.1:8005:8000"
+    depends_on:
+      seed:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/healthz')"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  # The photos are in the app's volume, so this runs here and writes to the computer's own folder.
+  learn:
+    <<: *app
+    user: root  # that folder belongs to the computer's user, not to the app (Linux)
+    command: ["fabric", "learn-from-corrections"]
+    profiles: ["tools"]
+    restart: "no"
+    volumes:
+      - ./secrets:/run/secrets:ro
+      - uploads:/app/data/uploads:ro
+      - ./data/corrections:/app/data/corrections
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+
+  # For the tests only: in memory, empty at every start, and it never holds a real password.
+  test-db:
+    image: postgres:16-alpine
+    profiles: ["test"]
+    environment:
+      POSTGRES_USER: fabric
+      POSTGRES_PASSWORD: test-only
+    command: ["postgres", "-c", "fsync=off", "-c", "log_error_verbosity=terse"]
+    tmpfs:
+      - /var/lib/postgresql/data:size=300m
+    ports:
+      - "127.0.0.1:5439:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U fabric"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:
+  uploads:

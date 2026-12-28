@@ -1,0 +1,281 @@
+{
+  "made_on": "2026-12-24",
+  "photos": {
+    "train": 726,
+    "validation": 220,
+    "test": 142
+  },
+  "faults": {
+    "train": 955,
+    "validation": 271,
+    "test": 162
+  },
+  "photos_without_a_fault": 2,
+  "faults_with_a_drawn_outline": 147,
+  "faults_with_a_rectangle": 1241,
+  "photos_by_kind_and_factory": {
+    "DropStitch": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 0,
+      "F4": 116
+    },
+    "Hole": {
+      "F1": 0,
+      "F2": 1,
+      "F3": 3,
+      "F4": 117
+    },
+    "Horizontal LineMark": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 0,
+      "F4": 93
+    },
+    "Knot": {
+      "F1": 113,
+      "F2": 0,
+      "F3": 0,
+      "F4": 0
+    },
+    "Oil Spot": {
+      "F1": 0,
+      "F2": 86,
+      "F3": 0,
+      "F4": 0
+    },
+    "Setup": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 108,
+      "F4": 0
+    },
+    "Slub": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 0,
+      "F4": 118
+    },
+    "Vertical LineMark": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 0,
+      "F4": 179
+    },
+    "Yarn Dust": {
+      "F1": 16,
+      "F2": 176,
+      "F3": 1,
+      "F4": 0
+    }
+  },
+  "photos_by_phone_and_factory": {
+    "Apple iPhone 14 Pro Max": {
+      "F1": 0,
+      "F2": 0,
+      "F3": 0,
+      "F4": 587
+    },
+    "Google Pixel 6": {
+      "F1": 129,
+      "F2": 262,
+      "F3": 110,
+      "F4": 0
+    }
+  },
+  "size_by_kind": {
+    "DropStitch": {
+      "faults": 127,
+      "small_one": 0.0127,
+      "typical": 0.0639,
+      "large_one": 0.136,
+      "below_a_thousandth_of_the_photo": 0.0
+    },
+    "Hole": {
+      "faults": 122,
+      "small_one": 0.0022,
+      "typical": 0.0051,
+      "large_one": 0.0109,
+      "below_a_thousandth_of_the_photo": 0.0328
+    },
+    "Horizontal LineMark": {
+      "faults": 95,
+      "small_one": 0.0553,
+      "typical": 0.0913,
+      "large_one": 0.1206,
+      "below_a_thousandth_of_the_photo": 0.0
+    },
+    "Knot": {
+      "faults": 114,
+      "small_one": 0.0038,
+      "typical": 0.01,
+      "large_one": 0.0191,
+      "below_a_thousandth_of_the_photo": 0.0
+    },
+    "Oil Spot": {
+      "faults": 154,
+      "small_one": 0.0001,
+      "typical": 0.0051,
+      "large_one": 0.0436,
+      "below_a_thousandth_of_the_photo": 0.3831
+    },
+    "Setup": {
+      "faults": 130,
+      "small_one": 0.005,
+      "typical": 0.0566,
+      "large_one": 0.3484,
+      "below_a_thousandth_of_the_photo": 0.0
+    },
+    "Slub": {
+      "faults": 118,
+      "small_one": 0.0098,
+      "typical": 0.0307,
+      "large_one": 0.0628,
+      "below_a_thousandth_of_the_photo": 0.0
+    },
+    "Vertical LineMark": {
+      "faults": 299,
+      "small_one": 0.0239,
+      "typical": 0.0637,
+      "large_one": 0.102,
+      "below_a_thousandth_of_the_photo": 0.0033
+    },
+    "Yarn Dust": {
+      "faults": 229,
+      "small_one": 0.0015,
+      "typical": 0.0044,
+      "large_one": 0.0127,
+      "below_a_thousandth_of_the_photo": 0.0306
+    }
+  },
+  "size_of_all": {
+    "faults": 1388,
+    "small_one": 0.0024,
+    "typical": 0.022,
+    "large_one": 0.1026,
+    "below_a_thousandth_of_the_photo": 0.0512
+  },
+  "same_cloth": {
+    "limit": 0.4,
+    "least_alike_pair_the_authors_grouped": 0.6235,
+    "pairs_from_different_factories": 370895,
+    "of_these_above_the_limit": [
+      [
+        "BDFD9_0930",
+        "BDFD9_1085",
+        0.4231
+      ],
+      [
+        "BDFD9_0964",
+        "BDFD9_1085",
+        0.9768
+      ]
+    ],
+    "pairs_above_the_limit_across_splits": 148,
+    "groups_by_the_authors": 1014,
+    "groups_by_our_check": 935,
+    "left_out": {
+      "train": 52,
+      "validation": 18
+    },
+    "left_out_by_kind": {
+      "Vertical LineMark": 28,
+      "Horizontal LineMark": 1,
+      "Slub": 22,
+      "Knot": 6,
+      "Yarn Dust": 3,
+      "Setup": 10
+    },
+    "photos_left": {
+      "train": 674,
+      "test": 142,
+      "validation": 202
+    },
+    "names": [
+      "BDFD9_0039",
+      "BDFD9_0088",
+      "BDFD9_0146",
+      "BDFD9_0158",
+      "BDFD9_0171",
+      "BDFD9_0176",
+      "BDFD9_0182",
+      "BDFD9_0185",
+      "BDFD9_0195",
+      "BDFD9_0197",
+      "BDFD9_0201",
+      "BDFD9_0203",
+      "BDFD9_0204",
+      "BDFD9_0209",
+      "BDFD9_0217",
+      "BDFD9_0218",
+      "BDFD9_0229",
+      "BDFD9_0231",
+      "BDFD9_0243",
+      "BDFD9_0256",
+      "BDFD9_0258",
+      "BDFD9_0263",
+      "BDFD9_0270",
+      "BDFD9_0276",
+      "BDFD9_0277",
+      "BDFD9_0280",
+      "BDFD9_0285",
+      "BDFD9_0288",
+      "BDFD9_0291",
+      "BDFD9_0295",
+      "BDFD9_0299",
+      "BDFD9_0300",
+      "BDFD9_0305",
+      "BDFD9_0307",
+      "BDFD9_0314",
+      "BDFD9_0319",
+      "BDFD9_0323",
+      "BDFD9_0329",
+      "BDFD9_0332",
+      "BDFD9_0467",
+      "BDFD9_0473",
+      "BDFD9_0482",
+      "BDFD9_0526",
+      "BDFD9_0528",
+      "BDFD9_0532",
+      "BDFD9_0536",
+      "BDFD9_0541",
+      "BDFD9_0542",
+      "BDFD9_0543",
+      "BDFD9_0544",
+      "BDFD9_0585",
+      "BDFD9_0681",
+      "BDFD9_0683",
+      "BDFD9_0700",
+      "BDFD9_0702",
+      "BDFD9_0705",
+      "BDFD9_0706",
+      "BDFD9_0808",
+      "BDFD9_0813",
+      "BDFD9_0817",
+      "BDFD9_1050",
+      "BDFD9_1051",
+      "BDFD9_1052",
+      "BDFD9_1054",
+      "BDFD9_1055",
+      "BDFD9_1056",
+      "BDFD9_1057",
+      "BDFD9_1058",
+      "BDFD9_1084",
+      "BDFD9_1086"
+    ]
+  },
+  "guessing_without_looking": {
+    "always the most common kind": {
+      "right": 0.1878,
+      "photos": 197
+    },
+    "from the factory": {
+      "right": 0.5025,
+      "photos": 197
+    },
+    "from the factory and the photo's size": {
+      "right": 0.665,
+      "photos": 197
+    }
+  }
+}

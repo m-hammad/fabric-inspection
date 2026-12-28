@@ -1,0 +1,13 @@
+{
+  "made_on": "2026-12-26",
+  "photos": 202,
+  "largest_difference_in_the_fault_map": 7.2e-06,
+  "photos_with_other_marks_or_names": 0,
+  "megabytes": 2.58,
+  "numbers_in_the_network": 582666,
+  "milliseconds_per_photo": {
+    "PyTorch": 173.5382,
+    "ONNX Runtime, 2 threads, as in the app": 97.952
+  },
+  "measured_on": "an ordinary laptop without a graphics card (Intel Core i5, 8th generation)"
+}
