@@ -5,3 +5,5 @@
 *.onnx binary
 *.tflite binary
 *.wasm binary
+# A copy of Google's LiteRT.js, not code of this project: leave it out of GitHub's language statistics.
+fabric/web/phone/litert/** linguist-vendored
