@@ -10,8 +10,10 @@ A much smaller TensorFlow model does the same inside the phone's browser, withou
 
 ![The app: a photo of cloth with the fault marked, its suggested name, and the draft entry next to it](docs/screenshot.png)
 
-**[Watch the video](docs/demo.mp4)** (2:01): the app, the phone page, the test for cheating and the code
-behind them. Recorded from the running app, in Chrome on a computer; the phone is drawn around it.
+**Video** (2:01, also as a [file](docs/demo.mp4)): the app, the phone page, the test for cheating and the
+code behind them. Recorded from the running app, in Chrome on a computer; the phone is drawn around it.
+
+https://github.com/user-attachments/assets/d931d05b-94d1-490c-bbb9-1b714a930bdf
 
 ## What it does
 
